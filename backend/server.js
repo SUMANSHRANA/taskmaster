@@ -11,7 +11,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use(express.static("public"));
 // ✅ CORS FIX (works for local + deployed)
 app.use(cors({
-  origin: process.env.FRONTEND_URL || "*",
+  origin: "https://taskmaster-1luw.onrender.com",
   credentials: true
 }));
 // ✅ Request Logger
